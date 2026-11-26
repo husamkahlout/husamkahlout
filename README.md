@@ -109,12 +109,19 @@ class HusamAlkahlout extends SeniorFlutterDeveloper {
 
 ---
 
-## 📊 GitHub stats
+## 📈 In numbers
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=husamkahlout&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=husamkahlout&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="160"><h2>5+</h2>years of Flutter</td>
+    <td align="center" width="160"><h2>18K+</h2>app downloads</td>
+    <td align="center" width="160"><h2>4.9★</h2>Google Play rating</td>
+    <td align="center" width="160"><h2>~57K</h2>lines of Dart in one app</td>
+    <td align="center" width="160"><h2>5★</h2>freelance reviews</td>
+  </tr>
+</table>
+
+<p align="center"><sub>Most of my production code lives in private client repositories.</sub></p>
 
 ---
 
